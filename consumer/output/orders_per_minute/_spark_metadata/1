@@ -1,0 +1,2 @@
+v1
+{"path":"file:///home/puru-khedre/Desktop/Kafka-demo-spark/consumer/output/orders_per_minute/part-00000-d4758a0c-f00c-406e-9919-f771d04ed079-c000.snappy.parquet","size":615,"isDir":false,"modificationTime":1782736693078,"blockReplication":1,"blockSize":33554432,"action":"add"}
